@@ -1,0 +1,6 @@
+@HealthBridgeApi_HostAddress = http://localhost:5034
+
+GET {{HealthBridgeApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
